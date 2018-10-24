@@ -2,7 +2,7 @@
 
 ##Team members
 * Damion  
-* Raudridhi 
+* Ruaridhi 
 * Seb 
 * Vic 
 
