@@ -6,6 +6,7 @@
   * In application.properties you can set things such as the base-path (for example /api) or the type of databse (postgres)
   * In application-dev.properties you set the path to the database (for example: localhost:5432/acebook_springboot_development)
   * For production, we'd need to create application-prod.properties and set path to a live database
+  * You can make your app automatically creating a table (and drop existing ones) in resources/db/migration/V1__init.sql
 
 * CrudRepository
   * Classes are passed into CrudRepository and turned into endpoints with CrudRepository in each classes individual repository file. For example, for notes class, create NotesRepository.java in repository folder. 
