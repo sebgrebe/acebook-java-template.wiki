@@ -1,1 +1,2 @@
-* Walkthrough for setting up spring-boot app with CRUDRepository: https://spring.io/guides/gs/accessing-data-jpa/
+* Walkthrough for setting up spring-boot app with CRUDRepository: https://spring.io/guides/gs/accessing-data-jpa/  
+  * In order to get it work, I had to replace the dependencies in pom.xml with the dependencies in acebook-template
