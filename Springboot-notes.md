@@ -1,0 +1,1 @@
+* Walkthrough for setting up spring-boot app with CRUDRepository: https://spring.io/guides/gs/accessing-data-jpa/
