@@ -1,8 +1,4 @@
-# Sprint 2 
-
-As discussed Wed, 24/10, 10 am
-
-## Goals 
+## Goals (as set Wed, 24/10, 10 am)
 * Install maven (1h, Wednesday am) 
 * Build springboot/thymeleaf 'Hello World' app (2h, Wednesday am and pm)
 * Build database-backed springboot/thymeleaf basic CRUD app (4h?, Wed pm and Thu am)
