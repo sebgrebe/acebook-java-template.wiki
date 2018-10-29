@@ -21,3 +21,5 @@ I can update my post on the page
 ```
 
 ## Diagram 
+[[https://github.com/sebgrebe/acebook-java-template/blob/master/diagram_mvp.jpg|alt=diagram mvp]]
+
