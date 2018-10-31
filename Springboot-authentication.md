@@ -2,7 +2,7 @@ Notes on authentication in springboot
 
 [Example of springboot authentication](https://hellokoding.com/registration-and-login-example-with-spring-security-spring-boot-spring-data-jpa-hsql-jsp/) 
 
-## Databases
+## Databases 
 - set up databases
   - need a user database
   - need to expand the posts database so that it has a foreign key to the user database, indicating who posted it 
