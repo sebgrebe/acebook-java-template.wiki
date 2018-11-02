@@ -15,7 +15,7 @@
   - Break up work into as small chunks as possible. SEB
   - Make the success criteria as specific as possible (checklist for tickets) SEB
 - General understanding of how full stack apps work: frontend, API, models, database DH
-- Specific understanding of technology/languages: React, Spring-boot, Java syntax, Postman, HTTP requests 
+- Specific understanding of technology/languages: React, Spring-boot, Java syntax, Postman, HTTP requests DH
 - "Delayed" learning: Sometimes the fact that you have learnt something is only revealed later DH
 - Sleep on a problem: When stuck on a problem, the best strategy can be to step away from it and come back to it later. DH
  
